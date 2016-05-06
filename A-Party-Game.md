@@ -1,6 +1,3 @@
-A Party Game
-------------
-
 ## A party
 A classic party is between two opponents and is in real time
 
