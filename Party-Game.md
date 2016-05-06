@@ -1,4 +1,4 @@
-## A party
+## Progress
 A classic party is between two opponents and is in real time
 
 ## How to win a party
